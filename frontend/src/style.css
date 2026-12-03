@@ -1,0 +1,101 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #183031;
+  background: #f3f7f6;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.frame { width: min(100% - 2.5rem, 63rem); margin-inline: auto; }
+
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid #dbe5e2;
+}
+
+.brand { padding-block: 1.3rem; font-weight: 750; }
+
+.intro {
+  margin: 3.4rem 0 1.5rem;
+  padding: clamp(1.5rem, 5vw, 3.25rem);
+  border-radius: 1.25rem;
+  background: linear-gradient(110deg, #103b38, #146353);
+  color: #fff;
+}
+
+.intro h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+}
+
+.intro p { margin: 1rem 0 0; color: #dceee8; }
+
+.search-card, .result {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid #dbe5e2;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr;
+  gap: 1rem;
+}
+
+label { display: grid; gap: .45rem; font-weight: 650; min-width: 0; }
+input, button { font: inherit; }
+
+input {
+  width: 100%;
+  min-height: 3rem;
+  padding: .65rem .8rem;
+  border: 1px solid #aebfba;
+  border-radius: .55rem;
+  color: #183031;
+  background: #fff;
+}
+
+.actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.25rem; }
+button {
+  min-height: 2.75rem;
+  padding: .55rem 1.15rem;
+  border: 1px solid #12584a;
+  border-radius: .55rem;
+  background: #12584a;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) { background: #0d453a; color: #fff; }
+button:disabled { opacity: .58; cursor: default; }
+button.cancel { background: #fff; color: #12584a; }
+:focus-visible { outline: 3px solid #248575; outline-offset: 3px; }
+
+.result {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 4px solid #258372;
+}
+.result h2 { margin: 0; font-size: 1.25rem; overflow-wrap: anywhere; }
+.result p { margin: .35rem 0 0; }
+.price { display: grid; gap: .2rem; }
+.price strong { font-size: 1.65rem; color: #12584a; }
+.price span, footer, .result p { color: #49605b; font-size: .9rem; }
+.notice { padding: 1rem; border-radius: .65rem; background: #e2efea; }
+.error { background: #fbe8e4; color: #812f24; }
+footer { padding: 1.25rem 0 2rem; }
+
+@media (max-width: 640px) {
+  .intro { margin-top: 1.5rem; }
+  .fields { grid-template-columns: 1fr; }
+}
+

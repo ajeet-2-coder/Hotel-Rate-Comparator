@@ -1,0 +1,21 @@
+{
+  "name": "hotel-rate-comparator",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:backend": "npm run dev -w backend",
+    "dev:worker": "npm run worker -w backend",
+    "build": "npm run build --workspaces",
+    "start": "node backend/dist/src/server.js",
+    "start:worker": "node backend/dist/src/worker.js",
+    "test": "npm test -w backend",
+    "test:unit": "npm run test:unit -w backend"
+  }
+}
